@@ -3,8 +3,8 @@
   "leagues": {
     "1312238972738502656": {
       "bootstrapped_at": "2026-05-17T21:21:20.378548Z",
-      "last_run_at": "2026-12-01T05:00:24.322775Z",
-      "current_nfl_week": 12,
+      "last_run_at": "2026-12-01T05:05:17.621413Z",
+      "current_nfl_week": 13,
       "seen_transaction_ids": [
         "1361529975403970560",
         "1361441686751817728",
@@ -567,6 +567,11 @@
         {
           "key": "1312238972738502656:settings_changed:49982733e6b1",
           "posted_at": "2026-11-24T16:40:21.293795Z",
+          "severity": "BLOCK"
+        },
+        {
+          "key": "1312238972738502656:calendar_reminders:trade_deadline_active:2026",
+          "posted_at": "2026-12-01T05:05:17.621315Z",
           "severity": "BLOCK"
         }
       ]
