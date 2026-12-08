@@ -3,7 +3,7 @@
   "leagues": {
     "1312238972738502656": {
       "bootstrapped_at": "2026-05-17T21:21:20.378548Z",
-      "last_run_at": "2026-12-08T16:40:23.295718Z",
+      "last_run_at": "2026-12-08T16:45:18.239426Z",
       "current_nfl_week": 14,
       "seen_transaction_ids": [
         "1361529975403970560",
@@ -258,10 +258,10 @@
         "roster_oversight",
         "faab_reset_check"
       ],
-      "last_settings_hash": "317f7414f03b817bb3be4c53cc95987d79c84a32",
+      "last_settings_hash": "6d847cbd3e2b6bae7abfd4255963cb83f0e97f2e",
       "last_settings_snapshot": {
         "best_ball": 0,
-        "last_report": 13,
+        "last_report": 12,
         "waiver_budget": 100,
         "disable_adds": 0,
         "capacity_override": 0,
