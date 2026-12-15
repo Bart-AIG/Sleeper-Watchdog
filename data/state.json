@@ -3,7 +3,7 @@
   "leagues": {
     "1312238972738502656": {
       "bootstrapped_at": "2026-05-17T21:21:20.378548Z",
-      "last_run_at": "2026-12-15T16:35:18.023835Z",
+      "last_run_at": "2026-12-15T16:40:21.895021Z",
       "current_nfl_week": 15,
       "seen_transaction_ids": [
         "1361529975403970560",
@@ -260,10 +260,10 @@
         "roster_oversight",
         "faab_reset_check"
       ],
-      "last_settings_hash": "317f7414f03b817bb3be4c53cc95987d79c84a32",
+      "last_settings_hash": "fbd477fe8beb23081436fdd08353fdc566e67071",
       "last_settings_snapshot": {
         "best_ball": 0,
-        "last_report": 13,
+        "last_report": 14,
         "waiver_budget": 100,
         "disable_adds": 0,
         "capacity_override": 0,
@@ -280,7 +280,7 @@
         "playoff_type": 1,
         "taxi_slots": 3,
         "sub_start_time_eligibility": 0,
-        "last_scored_leg": 13,
+        "last_scored_leg": 14,
         "daily_waivers_days": 5461,
         "sub_lock_if_starter_active": 0,
         "playoff_week_start": 15,
@@ -309,11 +309,11 @@
         "trade_review_days": 0,
         "bench_lock": 0,
         "offseason_adds": 1,
-        "leg": 13,
+        "leg": 14,
         "daily_waivers_base": 4,
         "reserve_slots": 4,
         "reserve_allow_cov": 1,
-        "daily_waivers_last_ran": 8
+        "daily_waivers_last_ran": 15
       },
       "last_commish_user_ids": [
         "335897534494965760"
@@ -592,6 +592,11 @@
           "key": "1312238972738502656:calendar_reminders:playoffs_started:2026",
           "posted_at": "2026-12-15T05:05:18.141266Z",
           "severity": "FLAG"
+        },
+        {
+          "key": "1312238972738502656:settings_changed:fbd477fe8beb",
+          "posted_at": "2026-12-15T16:40:21.894903Z",
+          "severity": "BLOCK"
         }
       ]
     }
